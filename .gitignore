@@ -1,0 +1,45 @@
+# Manufacturer datasheets are copyright of their manufacturers and are not
+# redistributed. The README links to the official download.
+datasheets/
+manuals/
+
+# Internal notes, testing and issue tracking stay local
+/internal/
+/private/
+/notes/
+/testing/
+/test-results/
+TODO*
+NOTES*
+*.local.md
+
+# AI assistant and tooling state
+.claude/
+CLAUDE.md
+.kilo/
+.kilocode/
+
+# KiCad backups, caches and lock files
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+*.bak
+*-bak
+_autosave-*
+\#auto_saved_files\#
+
+# Fabrication outputs
+gerbers/
+fab/
+production/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
