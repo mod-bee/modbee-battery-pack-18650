@@ -65,6 +65,18 @@ The current protection sets the practical limits. With the ±20 % tolerance, OCC
 | RT1 / J1 / J2 | Charger temperature sensor (not connected to the protector) |
 | J3, J4, J5 | PACK+ / PACK− outputs, in parallel |
 
+## Pinout and wiring
+
+![Battery pack pinout: cell holders, connectors and JP1](images/modbee-battery-pack-18650-pinout.webp)
+
+![Battery pack typical wiring](images/modbee-battery-pack-18650-wiring.webp)
+
+The wiring sheet shows the protection inside the pack, the pack with the
+ModBee MPPT charger, with any Li-ion charger and a load, the JP1 options,
+fault recovery, and connecting packs in parallel. Vector versions:
+[pinout](images/modbee-battery-pack-18650-pinout.svg),
+[typical wiring](images/modbee-battery-pack-18650-wiring.svg).
+
 ## Connectors
 
 **J3 – pack terminal (5 A max)**
@@ -126,7 +138,7 @@ The balancing current is small (about 10 mA). It can trim small differences duri
 
 ## Getting started
 
-1. Check JP1. Pads 1–2 bridged uses the thermistor (RT2). Bridge pads 2–3 only if you deliberately want temperature protection off.
+1. Check JP1. Boards ship with pads 1–2 bridged, which uses the thermistor (RT2). Bridge pads 2–3 only if you deliberately want temperature protection off.
 2. Check the three cells as described in [Cells](#cells).
 3. Fit the cells, following the + and − markings on the holders. A reversed cell can damage the board and the cell.
 4. Measure between PACK+ and PACK− on J3, J4 or J5. It should equal the sum of the three cell voltages (12.6 V at most).
